@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gagner la Vibe Coding Arena II</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%235c95d0'/%3E%3Ctext x='16' y='20.7' font-family='Arial' font-weight='700' font-size='14' fill='white' text-anchor='middle'%3EVCA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fiches.css">
+<style>
+body{font-size:11.8px;line-height:1.36}
+.tete{margin-bottom:12px}
+.tete.mini h1{font-size:34px}.tete .sous{font-size:17px}.tete .mat{font-size:13.5px}
+.c{padding:12px 14px 12px}.grille{gap:16px}.page>.c:not(.tete),.page>.grille{margin-top:10px}
+section.page:nth-of-type(1)>.c,section.page:nth-of-type(1)>.grille{margin-top:23px!important}
+section.page:nth-of-type(2)>.c,section.page:nth-of-type(2)>.grille{margin-top:20px!important}
+section.page:nth-of-type(3)>.c,section.page:nth-of-type(3)>.grille{margin-top:19px!important}
+section.page:nth-of-type(4)>.c,section.page:nth-of-type(4)>.grille{margin-top:24px!important}.c h2{font-size:19px;margin-bottom:5px}.c h2 .n{width:24px;height:24px;font-size:16px}
+p{margin:0 0 4px}
+.def{color:var(--doux)}.def b{color:var(--ink)}
+.small{font-size:10.6px}
+.aere{display:flex;flex-direction:column}.aere>*:not(h2){margin-top:auto!important;margin-bottom:auto!important}
+.flux{display:flex;align-items:center;gap:3px;flex-wrap:nowrap;justify-content:space-between}
+.flux .pill{font-size:10.6px;padding:3px 7px;margin:0;text-align:center;line-height:1.2;border-radius:12px}
+.flux .pill b{display:block;font-family:"Patrick Hand";font-weight:400;font-size:15px}
+.flux .fleche{font-size:15px}
+svg text{font-family:"Patrick Hand";fill:#24304f}
+svg text.nu{font-family:Nunito,sans-serif}
+.bars{display:grid;grid-template-columns:auto 1fr;gap:4px 8px;align-items:center}
+.bars .l{font-weight:700;white-space:nowrap}
+.bars .t{height:17px;position:relative}
+.bars .t i{display:block;height:100%;border-radius:5px;background:var(--b);border:1.4px solid var(--ink)}
+.bars .t span{position:absolute;top:0;line-height:17px;font-family:"Patrick Hand";font-size:14.5px;margin-left:6px;white-space:nowrap}
+.non,.oui{position:relative;padding-left:22px;margin:3px 0}
+.non{color:var(--doux);text-decoration:line-through;text-decoration-color:var(--rouge);text-decoration-thickness:1.6px}
+.non::before,.non::after{content:"";position:absolute;left:2px;top:7px;width:13px;height:2px;background:var(--rouge);transform:rotate(45deg)}
+.non::after{transform:rotate(-45deg)}
+.oui::before{content:"";position:absolute;left:5px;top:1px;width:5px;height:10px;border:solid var(--vert);border-width:0 2.4px 2.4px 0;transform:rotate(40deg)}
+.cartes{display:grid;gap:6px}
+.cartes .box{padding:5px 8px}
+.cartes .box b.t{display:block;font-family:"Patrick Hand";font-weight:400;font-size:16.5px;line-height:1.05}
+.cartes .box i{font-style:normal;color:var(--doux);font-size:10.6px;display:block;margin-bottom:2px}
+.tag{font-family:"Patrick Hand";font-size:14px;color:#fff;background:var(--b);border-radius:6px;padding:0 7px;display:inline-block}
+.pitch{display:flex;gap:3px;margin:4px 0 5px}
+.pitch div{border:1.5px solid var(--ink);border-radius:8px;padding:4px 6px;background:#fff;font-size:10.6px;line-height:1.25}
+.pitch b{display:block;font-family:"Patrick Hand";font-weight:400;font-size:15px}
+.src a{color:var(--ink)}
+td,th{padding:3px 6px}
+td b.h{font-family:"Patrick Hand";font-weight:400;font-size:14.5px;white-space:nowrap}
+tr.rouge td{background:#fde3e9}
+tr.nuit td{background:#ece5f8}
+.pied span:last-child{white-space:nowrap;flex:0 0 auto;margin-left:12px}
+.g{font-size:12.4px}
+.cols{columns:2;column-gap:18px}.cols span{display:block;break-inside:avoid;margin-bottom:2px}
+.tag{white-space:nowrap}
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 ============ -->
+<section class="page g" style="--hl:#c9def5">
+  <div class="tete mini">
+    <div class="mat">GAGNER UN HACKATHON IA · VIBE CODING ARENA II · 5 ET 6 DÉCEMBRE 2026</div>
+    <h1><span>Le terrain de jeu</span></h1>
+    <div class="sous">les vraies règles de samedi, relues dans le règlement en ligne le 3 décembre</div>
+  </div>
+
+  <div class="c bleu clair">
+    <h2><span class="n">1</span><span class="bar">Le week-end : ton vrai rendu, c'est la battle</span></h2>
+    <svg viewBox="0 0 726 118" style="width:100%;display:block">
+      <rect x="418" y="2" width="118" height="114" rx="10" fill="#fde3e9" stroke="#d9534f" stroke-width="1.6"/>
+      <line x1="20" y1="46" x2="706" y2="46" stroke="#24304f" stroke-width="3" stroke-linecap="round"/>
+      <g stroke="#24304f" stroke-width="1.6">
+        <circle cx="46" cy="46" r="8" fill="#5c95d0"/><circle cx="142" cy="46" r="8" fill="#e0ac2c"/><circle cx="238" cy="46" r="8" fill="#5c95d0"/>
+        <circle cx="334" cy="46" r="8" fill="#5fae74"/><circle cx="477" cy="46" r="11" fill="#d9534f"/><circle cx="584" cy="46" r="8" fill="#e98a46"/><circle cx="676" cy="46" r="8" fill="#957bd0"/>
+      </g>
+      <g text-anchor="middle" font-size="16">
+        <text x="46" y="26">Sam 9h30</text><text x="142" y="26">vers 10h45</text><text x="238" y="26">13h30 et 21h</text><text x="334" y="26">Sam 18h30</text>
+        <text x="477" y="24" font-size="18">Dim matin</text><text x="584" y="26">Dim 15h00</text><text x="676" y="26">jusqu'à 18h</text>
+      </g>
+      <g text-anchor="middle" font-size="11" class="nu">
+        <text class="nu" x="46" y="72">Thèmes dévoilés,</text><text class="nu" x="46" y="86">on commence</text>
+        <text class="nu" x="142" y="72">Thématique inscrite</text><text class="nu" x="142" y="86">(places limitées)</text>
+        <text class="nu" x="238" y="72">Mentors</text>
+        <text class="nu" x="334" y="72">Checkpoint :</text><text class="nu" x="334" y="86">ça tourne en ligne</text>
+        <text class="nu" x="477" y="72" font-weight="800">BATTLES en duel</text><text class="nu" x="477" y="86">projet jugé « dans</text><text class="nu" x="477" y="100">son état du moment »</text>
+        <text class="nu" x="584" y="72">Dépôt sur la</text><text class="nu" x="584" y="86">page d'équipe</text>
+        <text class="nu" x="676" y="72">Jury final,</text><text class="nu" x="676" y="86">vote du public</text>
+      </g>
+    </svg>
+    <p style="margin:2px 0 0"><b>Battle</b> = duel tiré au sort entre deux équipes du même thème, devant le jury de ce thème. Le mieux noté continue. Il reste <b>2 projets par thème</b> pour la finale. Le perdant dépend d'un <b>repêchage</b> (vote des présidents de jury et des mentors). Donc : produit montrable et pitch répété <span class="hl r">dimanche à 9h, pas à 15h</span>.</p>
+  </div>
+
+  <div class="grille" style="grid-template-columns:1.08fr 1fr;margin-top:10px;align-items:stretch">
+    <div class="c violet clair aere">
+      <h2><span class="n">2</span><span class="bar">La grille : 5 critères, 5 points chacun</span></h2>
+      <div class="bars" style="--b:#c9bdf0">
+        <span class="l">Idée et problème</span><div class="t"><i style="width:44%;background:#fdf1c9"></i></div>
+        <span class="l">MVP qui fonctionne</span><div class="t"><i style="width:44%"></i><span style="left:44%">départage en 1er</span></div>
+        <span class="l">Démo</span><div class="t"><i style="width:44%"></i><span style="left:44%">départage en 2e</span></div>
+        <span class="l">Design et expérience</span><div class="t"><i style="width:44%"></i></div>
+        <span class="l">Pitch</span><div class="t"><i style="width:44%;background:#fde5d1"></i></div>
+      </div>
+      <p style="margin-top:6px"><b>MVP</b> (produit minimum viable) = la plus petite version qui marche et qui montre l'usage.</p>
+      <p style="margin:0">L'idée pèse <b>20 %</b>. Ce que le jury voit à l'écran (MVP, démo, design) pèse <span class="hl p"><b>60 %</b></span>. « L'idée compte plus que l'implémentation » : pas dans cette grille.</p>
+    </div>
+    <div class="c rose clair aere">
+      <h2><span class="n">3</span><span class="bar">Ce qui a changé depuis le guide</span></h2>
+      <p class="non">Dépôt dimanche 14h00, par mail</p>
+      <p class="oui">Dépôt dimanche <b>15h00</b>, sur la <b>page d'équipe</b></p>
+      <p class="non">On mélange les thèmes librement</p>
+      <p class="oui"><b>Une seule thématique</b>, places limitées, premier inscrit premier servi, <b>un seul changement</b> permis</p>
+      <p class="non">Un seul jury pour tout le monde</p>
+      <p class="oui">Un jury par thème en battle, puis le jury final. <b>3e prix : vote du public</b></p>
+      <p class="def" style="margin:0">Durée du pitch et <b>format imposé du support</b> : annoncés au brief. Support non conforme = <b>éliminé</b>. Note-les à 9h30.</p>
+    </div>
+  </div>
+
+  <div class="grille" style="grid-template-columns:1.08fr 1fr;margin-top:10px;align-items:stretch">
+    <div class="c jaune clair aere">
+      <h2><span class="n">4</span><span class="bar">Juin : thèmes pris, thèmes primés</span></h2>
+      <div class="bars" style="--b:#f3d98a">
+        <span class="l">Agents IA</span><div class="t"><i style="width:63%"></i><span style="left:63%">7 projets</span></div>
+        <span class="l">Fintech</span><div class="t"><i style="width:63%"></i><span style="left:63%">7 (FinPilot)</span></div>
+        <span class="l">EdTech</span><div class="t"><i style="width:45%;background:#bfe3c8"></i><span style="left:45%">5 · 2e et 3e prix</span></div>
+        <span class="l">Retail</span><div class="t"><i style="width:36%"></i><span style="left:36%">4</span></div>
+        <span class="l">Cybersécurité</span><div class="t"><i style="width:27%"></i><span style="left:27%">3</span></div>
+        <span class="l">Coût de l'IA</span><div class="t"><i style="width:27%;background:#bfe3c8"></i><span style="left:27%">3 · 1er prix (Aery)</span></div>
+      </div>
+      <p class="def" style="margin:0">33 projets rendus. Les deux thèmes les plus chargés : 14 projets, 0 podium. Un seul événement : c'est un indice, pas une loi.</p>
+    </div>
+    <div class="c vert clair aere">
+      <h2><span class="n">5</span><span class="bar">Moins d'équipes = moins de duels</span></h2>
+      <svg viewBox="0 0 330 106" style="width:100%;display:block">
+        <g stroke="#24304f" stroke-width="1.4" fill="#fff">
+          <rect x="4" y="6" width="22" height="14" rx="3"/><rect x="4" y="24" width="22" height="14" rx="3"/><rect x="4" y="46" width="22" height="14" rx="3"/><rect x="4" y="64" width="22" height="14" rx="3"/>
+          <rect x="32" y="6" width="22" height="14" rx="3"/><rect x="32" y="24" width="22" height="14" rx="3"/><rect x="32" y="46" width="22" height="14" rx="3"/><rect x="32" y="64" width="22" height="14" rx="3"/>
+          <rect x="84" y="15" width="22" height="14" rx="3"/><rect x="84" y="33" width="22" height="14" rx="3"/><rect x="84" y="51" width="22" height="14" rx="3"/><rect x="84" y="69" width="22" height="14" rx="3" />
+          <rect x="136" y="24" width="22" height="14" rx="3" fill="#bfe3c8"/><rect x="136" y="46" width="22" height="14" rx="3" fill="#bfe3c8"/>
+          <rect x="204" y="6" width="22" height="14" rx="3"/><rect x="204" y="24" width="22" height="14" rx="3"/><rect x="204" y="46" width="22" height="14" rx="3"/><rect x="204" y="64" width="22" height="14" rx="3"/>
+          <rect x="258" y="24" width="22" height="14" rx="3" fill="#bfe3c8"/><rect x="258" y="46" width="22" height="14" rx="3" fill="#bfe3c8"/>
+        </g>
+        <g stroke="#5b6480" stroke-width="1.4" fill="none"><path d="M58 42h20M110 42h20M230 42h22"/><path d="M74 38l5 4-5 4M126 38l5 4-5 4M247 38l5 4-5 4"/></g>
+        <line x1="184" y1="2" x2="184" y2="104" stroke="#d3cdbd" stroke-width="1.4" stroke-dasharray="4 4"/>
+        <g font-size="14.5" text-anchor="middle"><text x="82" y="102">8 équipes : 2 duels à gagner</text><text x="246" y="102">4 équipes : 1 duel</text></g>
+      </svg>
+      <p style="margin:0">Un thème à <b>1 ou 2 équipes</b> qualifie d'office. À note de grille égale, prends le thème <span class="hl v">le moins chargé</span>, et inscris-le vite : les places partent dans l'ordre.</p>
+    </div>
+  </div>
+
+  <div class="c orange clair" style="margin-top:10px">
+    <h2><span class="n">6</span><span class="bar">Avant samedi : ce qui est permis</span></h2>
+    <div class="grille" style="grid-template-columns:1fr 1fr 1fr;gap:8px">
+      <div class="box" style="--b:var(--vert)"><span class="tag" style="--b:var(--vert)">Permis</span>
+        <p style="margin:3px 0 0">Comptes et outils prêts, skills et règles Claude Code, prompts, trame de pitch vide, personnes à appeler, composants open source.</p></div>
+      <div class="box" style="--b:var(--rouge)"><span class="tag" style="--b:var(--rouge)">Interdit</span>
+        <p style="margin:3px 0 0">Arriver avec le projet codé, reprendre largement un ancien projet (FinPilot compris), faire coder quelqu'un d'extérieur.</p></div>
+      <div class="box" style="--b:var(--orange)"><span class="tag" style="--b:var(--orange)">À demander à un mentor</span>
+        <p style="margin:3px 0 0">Un dépôt « squelette » déjà branché. Le MVP doit être fait « intégralement » pendant l'épreuve : prépare le <b>prompt</b> qui le génère, pas le code.</p></div>
+    </div>
+  </div>
+
+  <div class="pied"><span>Sources : règlement VCA II (réf. 2026-11-25, art. 4.4 à 6.2), FAQ, archive de l'édition 1</span><span>Gagner la VCA II · 1 / 5</span></div>
+</section>
+
+<!-- ============ PAGE 2 ============ -->
+<section class="page g" style="--hl:#f7c9d4">
+  <div class="tete mini">
+    <div class="mat">GAGNER UN HACKATHON IA · CE QUE MONTRENT 26 PROJETS GAGNANTS DE 2025 ET 2026</div>
+    <h1><span>Ce qui fait gagner</span></h1>
+    <div class="sous">une personne, une douleur, un « avant, après » qu'on voit en une minute</div>
+  </div>
+
+  <div class="grille" style="grid-template-columns:1.25fr 1fr;align-items:stretch">
+    <div class="c rose clair aere">
+      <h2><span class="n">1</span><span class="bar">Ce qui revient chez 26 gagnants</span></h2>
+      <div class="bars" style="--b:#f6b9c6">
+        <span class="l">Un utilisateur précis</span><div class="t"><i style="width:65%"></i><span style="left:65%">17 sur 26</span></div>
+        <span class="l">Un « avant, après » visible</span><div class="t"><i style="width:54%"></i><span style="left:54%">14</span></div>
+        <span class="l">Un problème vu de près</span><div class="t"><i style="width:42%"></i><span style="left:42%">11</span></div>
+        <span class="l">Un pur « spectacle »</span><div class="t"><i style="width:15%;background:#fff"></i><span style="left:15%">4, surtout en 2 à 4 heures</span></div>
+        <span class="l">Un chatbot à tout faire</span><div class="t"><i style="width:1%;background:#fff"></i><span style="left:1%">0</span></div>
+      </div>
+      <p class="def" style="margin:0">Comptage fait sur les palmarès d'Anthropic, OpenAI, Mistral Paris, Cursor, ElevenLabs, H x 42AI et de la VCA de juin. 14 des 26 viennent de concours d'une semaine en solo : les formats courts en équipe sont dans le cadre 2.</p>
+    </div>
+    <div class="c violet clair aere">
+      <h2><span class="n">3</span><span class="bar">Ce que disent les jurés</span></h2>
+      <p class="cite">A strong project with a confusing demo loses to a simpler project that the judges understand</p>
+      <p class="small def">JetBrains, juin 2026. Un projet fort mal montré perd contre un projet simple que le jury comprend.</p>
+      <p class="cite">The team with the best code almost never wins. The team with the best demo does</p>
+      <p class="small def">John Kim, 7 à 8 victoires déclarées, avril 2026.</p>
+      <p class="cite">Now the hard part is deciding what to build</p>
+      <p class="small def" style="margin:0">Vibe Coding Olympics, mars 2026. Le gagnant : celui qui a fait les choix de produit les plus nets sous pression.</p>
+    </div>
+  </div>
+
+  <div class="c bleu clair" style="margin-top:10px">
+    <h2><span class="n">2</span><span class="bar">Six gagnants à avoir en tête</span></h2>
+    <div class="cartes" style="grid-template-columns:1fr 1fr 1fr;--b:var(--bleu)">
+      <div class="box"><b class="t">Veristral</b><i>1er, Mistral Paris, mars 2026, 30 h, à 3</i>Les intox à la télé sont vérifiées trop tard. <b>Démo</b>&nbsp;: la vérification s'affiche en direct sur l'image.</div>
+      <div class="box"><b class="t">Digital Guardian</b><i>1er et public, Cursor Hambourg, 48&nbsp;h</i>Les arnaques téléphoniques aux personnes âgées. <b>Démo</b>&nbsp;: un agent filtre l'appel suspect.</div>
+      <div class="box"><b class="t">Tekton</b><i>1er, Claude Build Day, juin 2026, 12 h, à 2</i>Les bâtiments anciens perdus au feu. <b>Démo</b>&nbsp;: on clique une pièce en 3D, sa source historique apparaît.</div>
+      <div class="box"><b class="t">CrossBeam</b><i>1er, Anthropic, février 2026, un avocat</i>Les permis de construire refusés. <b>Démo</b>&nbsp;: on glisse le plan et la lettre de refus, plan d'action en 20 minutes.</div>
+      <div class="box"><b class="t">veTriage</b><i>1er, OpenAI Build Week 2026, une vétérinaire</i>Un cabinet passé de 3 vétos à 1. <b>Démo</b>&nbsp;: l'accueil trie les appels urgents.</div>
+      <div class="box"><b class="t">TARA</b><i>prix spécial, Anthropic, un technicien des routes</i>Trop de routes à expertiser en Ouganda. <b>Démo</b>&nbsp;: une vidéo de dashcam devient l'étude chiffrée, « des semaines » en 5 heures.</div>
+    </div>
+  </div>
+
+  <div class="grille" style="grid-template-columns:1fr 1fr;margin-top:10px;align-items:stretch">
+    <div class="c vert clair aere">
+      <h2><span class="n">4</span><span class="bar">Le sujet : à ne plus faire, à faire</span></h2>
+      <p class="non">« Une plateforme IA pour les entreprises »</p>
+      <p class="oui">« L'accueil d'un cabinet véto passé de 3 vétos à 1 »</p>
+      <p class="non">Un copilote qui répond à tout</p>
+      <p class="oui">Un geste : je glisse le document, je reçois le plan d'action</p>
+      <p class="non">Cinq fonctions à moitié finies</p>
+      <p class="oui">Un seul parcours, de bout en bout, sur de vraies données</p>
+      <p class="non">Un schéma d'architecture et des slides</p>
+      <p class="oui">Quelque chose qui marche à l'écran avant 90 secondes</p>
+      <p class="def" style="margin:0">Test de mémoire d'un juré : une heure après, il doit pouvoir dire « c'était celui qui… » en une phrase.</p>
+    </div>
+    <div class="c orange clair aere">
+      <h2><span class="n">5</span><span class="bar">Deux idées à corriger</span></h2>
+      <div class="box" style="--b:var(--orange)"><b>« L'idée pèse plus que l'implémentation »</b>
+        <p style="margin:2px 0 0">Grille : idée 20 %, visible 60 %, et le MVP départage. Un juré de 2026 : la démo qui marche bat le projet ambitieux en slides « presque à chaque fois ». Samedi, le jury de battle n'est pas celui de juin.</p></div>
+      <div class="box" style="--b:var(--orange);margin-top:6px!important"><b>« Dans l'exécution, pas de souci »</b>
+        <p style="margin:2px 0 0">Chez Veristral, chaque morceau marchait seul, l'ensemble n'a marché qu'à <b>14h30</b> pour un dépôt à <b>15h29</b>, pitch pas prêt. Le risque à 4 n'est pas le code : c'est l'<span class="hl">assemblage</span> et Git.</p></div>
+    </div>
+  </div>
+
+  <div class="c jaune clair" style="margin-top:10px">
+    <h2><span class="n">6</span><span class="bar">Ton angle : emprunter un problème à quelqu'un du métier</span></h2>
+    <p style="margin:0">10 des 14 gagnants d'Anthropic connaissaient le problème de l'intérieur (médecin, avocat, réparateur, enseignante). Tu n'as pas dix ans de métier, mais tu as des proches qui en ont. MaestrIA, primé, a été construit par un jeune de 20 ans sans code : il a <span class="hl">interrogé son père charpentier</span> et mis ses règles dans un fichier. C'est ton rôle samedi matin.</p>
+  </div>
+
+  <div class="pied"><span>Sources : Anthropic, OpenAI, soubiran.dev, forum Cursor, JetBrains, dev.to Kurbaitaev (2026)</span><span>Gagner la VCA II · 2 / 5</span></div>
+</section>
+
+<!-- ============ PAGE 3 ============ -->
+<section class="page g" style="--hl:#fbe38d">
+  <div class="tete mini">
+    <div class="mat">GAGNER UN HACKATHON IA · SAMEDI DE 9H30 À 10H45</div>
+    <h1><span>La première heure</span></h1>
+    <div class="sous">20 problèmes sans IA, 3 coups de téléphone, une grille, une décision</div>
+  </div>
+
+  <div class="c jaune clair">
+    <h2><span class="n">1</span><span class="bar">75 minutes, pas une de plus</span></h2>
+    <div class="flux" style="--b:var(--jaune)">
+      <span class="pill"><b>9h30</b>brief : thèmes,<br>places, format</span><span class="fleche">→</span>
+      <span class="pill"><b>9h40</b>5 problèmes chacun,<br>seul, sans IA</span><span class="fleche">→</span>
+      <span class="pill"><b>9h50</b>on lit les 20,<br>on en garde 5</span><span class="fleche">→</span>
+      <span class="pill"><b>10h05</b>tu appelles 3 personnes,<br>les devs testent le risqué</span><span class="fleche">→</span>
+      <span class="pill"><b>10h30</b>la grille,<br>on tranche</span><span class="fleche">→</span>
+      <span class="pill" style="background:#fdf1c9"><b>10h45</b>thème inscrit<br>sur le site</span>
+    </div>
+  </div>
+
+  <div class="grille" style="grid-template-columns:1fr 1.12fr;margin-top:10px;align-items:stretch">
+    <div class="c bleu clair aere">
+      <h2><span class="n">2</span><span class="bar">Pourquoi sans IA d'abord</span></h2>
+      <div class="row" style="align-items:center;gap:10px">
+        <div style="text-align:center;flex:0 0 auto"><div class="hand" style="font-size:34px;line-height:1">23 / 27</div><div class="small def">étudiants</div></div>
+        <p style="margin:0">ont exploré <b>5 idées ou moins</b> dans un hackathon de vibe coding étudié en 2025 : ils s'arrêtent à la première idée qui tient (« convergence prématurée »).</p>
+      </div>
+      <p><b>Les idées d'IA se ressemblent</b> : chaque idée est meilleure, mais l'ensemble est moins varié (étude de 2024). À 9h35, trente équipes poseront la même question au même modèle.</p>
+      <p><b>Chacun seul, puis ensemble</b> : ce format donne plus d'idées et de meilleures, et le groupe repère mieux les bonnes (étude de 2010).</p>
+      <p class="def" style="margin:0">L'IA sert après, comme contradicteur : « qui fait déjà ça ? », « un prompt suffit-il ? ».</p>
+    </div>
+    <div class="c rose clair aere">
+      <h2><span class="n">3</span><span class="bar">Écrire un problème, pas une idée</span></h2>
+      <div class="formule" style="font-size:16px">[une personne] perd [temps, argent, risque] quand [moment précis]</div>
+      <p class="non">« Une IA pour aider les PME avec leur cybersécurité »</p>
+      <p class="oui">« La comptable d'une PME de 12 personnes reçoit un faux RIB et ne sait pas qui appeler avant de payer »</p>
+      <p style="margin-top:4px"><b>Chiffrer la douleur</b>, avec ta formule de SofIA :</p>
+      <div class="formule" style="font-size:15px">heures perdues par semaine × coût de l'heure × 52</div>
+      <p class="def" style="margin:0">Le chiffre vient de la personne appelée, pas d'une statistique de marché.</p>
+    </div>
+  </div>
+
+  <div class="grille" style="grid-template-columns:1.12fr 1fr;margin-top:10px;align-items:stretch">
+    <div class="c violet clair">
+      <h2><span class="n">4</span><span class="bar">La grille : 0, 1 ou 2 points par question</span></h2>
+      <table>
+        <tr><td><b>1</b></td><td>Une personne <b>nommée</b> a ce problème, et on lui a parlé ce matin ?</td></tr>
+        <tr><td><b>2</b></td><td>La douleur a un <b>chiffre</b> (minutes, euros, fois par semaine) ?</td></tr>
+        <tr><td><b>3</b></td><td>L'« avant, après » se montre en <b>60 secondes</b> à l'écran ?</td></tr>
+        <tr><td><b>4</b></td><td>Le parcours peut tourner <b>en ligne à 18h30</b> ?</td></tr>
+        <tr><td><b>5</b></td><td>Ce n'est ni un chatbot, ni un tableau de bord, ni une « plateforme » ?</td></tr>
+      </table>
+      <div class="row" style="margin-top:6px;gap:6px;align-items:center">
+        <span class="tag" style="--b:var(--rouge)">moins de 7 sur 10 : on ne part pas</span>
+        <span class="small def">Égalité : le thème le moins chargé, puis le lien personnel.</span>
+      </div>
+    </div>
+    <div class="c orange clair aere">
+      <h2><span class="n">5</span><span class="bar">Qui tranche</span></h2>
+      <div class="row" style="align-items:center;gap:8px">
+        <svg class="ic" viewBox="0 0 40 40" style="--icf:#fde5d1"><circle class="p" cx="20" cy="13" r="7"/><path class="p" d="M6 36c0-8 6-12 14-12s14 4 14 12z"/></svg>
+        <p style="margin:0"><b>Celui qui pitche</b> choisit le problème : c'est lui qui devra le défendre.</p>
+      </div>
+      <div class="row" style="align-items:center;gap:8px">
+        <svg class="ic" viewBox="0 0 40 40" style="--icf:#e1edf9"><rect class="p" x="5" y="8" width="30" height="21" rx="3"/><path d="M14 16l-4 3 4 3M26 16l4 3-4 3M22 14l-4 10M13 35h14"/></svg>
+        <p style="margin:0"><b>Les développeurs</b> ont un droit de veto sur le faisable, après 15 minutes de test.</p>
+      </div>
+      <p class="def" style="margin:0">Valentin est capitaine : fais accepter cette règle <b>vendredi</b> dans le groupe, pas samedi à 10h30. Après 12h, on ne change plus de sujet.</p>
+    </div>
+  </div>
+
+  <div class="c vert clair" style="margin-top:10px">
+    <h2><span class="n">6</span><span class="bar">Qui appeler pour quel thème (à prévenir vendredi)</span></h2>
+    <div class="cartes" style="grid-template-columns:1fr 1fr 1fr;--b:var(--vert)">
+      <div class="box"><b class="t">Retail, e-commerce</b>Ton père : manager IT, en mission chez Boulanger.</div>
+      <div class="box"><b class="t">Cybersécurité, fintech</b>Ton oncle Lazhar : réseau et datacenter, Société Générale.</div>
+      <div class="box"><b class="t">Gestion financière</b>Ta mère, ancienne comptable. Valentin : FinPilot, les contrôleurs de gestion.</div>
+      <div class="box"><b class="t">EdTech, formation</b>Zakia (prof à l'IUT), ta sœur en prépa, Jules aux Arts et Métiers.</div>
+      <div class="box"><b class="t">Agents, automatisation</b>Tes anciens clients de SofIA : ils ont déjà dit où ils perdent du temps.</div>
+      <div class="box"><b class="t">Santé, animaux</b>Philibert, en études de vétérinaire.</div>
+    </div>
+    <p style="margin:6px 0 0">Le message de vendredi : <span class="hl v">« samedi entre 10h et 12h, je t'appelle 5 minutes, j'ai une question sur ton travail »</span>. Pendant l'appel, note <b>une phrase exacte</b> et <b>un chiffre</b> : ils iront dans le pitch, avec le prénom et le métier.</p>
+  </div>
+
+  <div class="pied"><span>Sources : Gama et al. (arXiv, 2025) · Doshi et Hauser (2024) · Girotra et al. (2010) · archive VCA</span><span>Gagner la VCA II · 3 / 5</span></div>
+</section>
+
+<!-- ============ PAGE 4 ============ -->
+<section class="page" style="--hl:#c9ecd0">
+  <div class="tete mini">
+    <div class="mat">GAGNER UN HACKATHON IA · LE PROTOCOLE DU WEEK-END</div>
+    <h1><span>Les 24 heures et le sommeil</span></h1>
+    <div class="sous">gel des fonctions à 1h, tu dors, la battle est prête dimanche à 9h</div>
+  </div>
+
+  <div class="c vert clair">
+    <h2><span class="n">1</span><span class="bar">Heure par heure : l'équipe, et toi</span></h2>
+    <table>
+      <tr><th style="width:118px">Quand</th><th>L'équipe</th><th>Toi</th></tr>
+      <tr><td><b class="h">Sam 9h30 à 10h45</b></td><td>Thèmes, 20 problèmes, grille, thème inscrit</td><td>Tu mènes la méthode, tu appelles, tu tranches</td></tr>
+      <tr><td><b class="h">10h45 à 13h30</b></td><td>Squelette en ligne, dossiers répartis, 1er écran</td><td>Script de démo (6 écrans au plus), phrase d'identité</td></tr>
+      <tr><td><b class="h">13h30 à 18h30</b></td><td>Le parcours de bout en bout, <b>assemblé</b>, sur de vraies données</td><td>Écrans de démo, contenus, données préchargées ; tu coupes ce qui sort du script</td></tr>
+      <tr><td><b class="h">18h30</b></td><td>Checkpoint : ça tourne <b>en ligne</b></td><td>Tu le montres à un inconnu, chrono : moins de 90 s</td></tr>
+      <tr><td><b class="h">21h à 1h</b></td><td>Solidité, cas d'erreur, design des écrans montrés</td><td>Pitch v1, support au format imposé, <b>vidéo de secours</b></td></tr>
+      <tr class="nuit"><td><b class="h">1h à 7h</b></td><td><b>Gel</b> : plus rien de nouveau. Relais, corrections seulement</td><td><b>Tu dors</b> 4 à 5 heures (chez toi, la FAQ l'autorise)</td></tr>
+      <tr><td><b class="h">Dim 7h à 9h</b></td><td>Test sur un autre ordinateur et un téléphone</td><td>2 répétitions au chrono, 6 réponses prêtes</td></tr>
+      <tr class="rouge"><td><b class="h">Dim matin</b></td><td><b>Battles</b> : un développeur tient la démo</td><td>Tu pitches. Celui qui parle ne clique pas</td></tr>
+      <tr><td><b class="h">Jusqu'à 14h30</b></td><td>Corrections tirées des questions du jury, vidéo finale</td><td>Tu ajustes le pitch, tu déposes les liens à <b>14h30</b></td></tr>
+      <tr><td><b class="h">Après 15h</b></td><td>Jury final, vote du public</td><td>Tu parles à la salle autant qu'au jury</td></tr>
+    </table>
+  </div>
+
+  <div class="c violet clair" style="margin-top:10px">
+    <h2><span class="n">2</span><span class="bar">Rester éveillé : ce que mesurent les études</span></h2>
+    <svg viewBox="0 0 726 104" style="width:100%;display:block">
+      <rect x="20" y="40" width="330" height="18" fill="#e1f3e4" stroke="#24304f" stroke-width="1.5"/>
+      <rect x="350" y="40" width="250" height="18" fill="#fdf1c9" stroke="#24304f" stroke-width="1.5"/>
+      <rect x="600" y="40" width="96" height="18" fill="#f6b9c6" stroke="#24304f" stroke-width="1.5"/>
+      <g stroke="#24304f" stroke-width="1.5"><path d="M20 58v6M199 58v6M350 58v6M377 34v24M545 34v24M638 34v24M600 58v6M696 58v6"/></g>
+      <g font-size="13" text-anchor="middle" fill="#5b6480"><text x="20" y="77">0 h</text><text x="199" y="77">10 h</text><text x="350" y="77">17 h</text><text x="600" y="77">32 h</text><text x="696" y="77">36 h</text></g>
+      <g font-size="15.5" text-anchor="middle"><text x="377" y="16">2h du matin</text><text x="545" y="16">battles</text><text x="638" y="16">finale</text></g>
+      <g font-size="13" text-anchor="middle"><text x="377" y="30">19 h d'éveil</text><text x="545" y="30">28 h</text><text x="638" y="30">33 h</text></g>
+      <g font-size="12" class="nu" text-anchor="middle">
+        <text class="nu" x="185" y="97">debout depuis samedi 7h</text>
+        <text class="nu" x="475" y="97" font-weight="800">17 à 19 h : comme à 0,5 g/L d'alcool</text>
+        <text class="nu" x="650" y="97" font-weight="800">pensée rigide</text>
+      </g>
+    </svg>
+    <div class="grille" style="grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:2px">
+      <p style="margin:0"><b>Ce qui lâche en premier</b> : l'attention (grand effet), donc les erreurs Git et les oublis. Le raisonnement pur résiste mieux.</p>
+      <p style="margin:0"><b>Après 32 à 36 h</b> : on répète ses erreurs et on n'intègre plus une information nouvelle. C'est le travail de celui qui répond au jury.</p>
+      <p style="margin:0"><b>Sieste</b> : 10 minutes améliorent tout de suite la vigilance, jusqu'à 2h30. 30 minutes donnent d'abord un passage à vide.</p>
+    </div>
+    <p class="small def" style="margin:4px 0 0">Études de laboratoire, pas de hackathon. La durée de 4 à 5 heures est un choix pratique. Veristral, gagnant : deux membres couchés à 22h, le troisième a dormi 2 heures.</p>
+  </div>
+
+  <div class="grille" style="grid-template-columns:1.1fr 1fr 1fr;margin-top:10px;align-items:stretch">
+    <div class="c bleu clair aere">
+      <h2><span class="n">3</span><span class="bar">Règles d'équipe</span></h2>
+      <ul class="ok" style="--b:var(--bleu)">
+        <li><b>Un dossier, une personne</b>, une session Claude Code chacun, sur sa branche</li>
+        <li>La branche principale est <b>toujours en ligne</b></li>
+        <li>On <b>assemble</b> dès samedi après-midi, pas dimanche</li>
+        <li>Toutes les 2 heures, 5 minutes : fait, en cours, bloqué</li>
+        <li>Une fonction pas solide après 2 heures est coupée</li>
+        <li>Toujours quelqu'un d'éveillé la nuit</li>
+      </ul>
+    </div>
+    <div class="c rose clair aere">
+      <h2><span class="n">4</span><span class="bar">Tes 3 interdits</span></h2>
+      <p class="non">Peaufiner un écran qui n'est pas dans le script de démo</p>
+      <p class="non">Rouvrir le choix du sujet après 12h</p>
+      <p class="non">Coder après 21h : tu pitches, tu testes, tu filmes</p>
+      <p class="def" style="margin:0">Ton point faible connu : affiner au lieu de livrer. Ici, livrer = un parcours qui tourne.</p>
+    </div>
+    <div class="c jaune clair aere">
+      <h2><span class="n">5</span><span class="bar">Comment mesurer</span></h2>
+      <ul class="ok" style="--b:var(--jaune)">
+        <li><b>10h45</b> : grille à 7 ou plus, 2 personnes appelées</li>
+        <li><b>18h30</b> : en ligne, moins de 90 s</li>
+        <li><b>1h</b> : vidéo de secours faite</li>
+        <li><b>Dim 9h</b> : 2 répétitions au chrono</li>
+        <li><b>14h30</b> : liens déposés</li>
+      </ul>
+      <p class="def" style="margin:0">Test final : un inconnu redit en une phrase ce que fait le produit, une heure après.</p>
+    </div>
+  </div>
+
+  <div class="pied"><span>Sources : Williamson et Feyer (2000) · Lim et Dinges (2010) · Harrison et Horne (1999) · Brooks et Lack (2006)</span><span>Gagner la VCA II · 4 / 5</span></div>
+</section>
+
+<!-- ============ PAGE 5 ============ -->
+<section class="page" style="--hl:#dccff4">
+  <div class="tete mini">
+    <div class="mat">GAGNER UN HACKATHON IA · DIMANCHE</div>
+    <h1><span>La démo, le pitch, les outils</span></h1>
+    <div class="sous">trois minutes minutées, une démo qui ne peut pas planter, et la suite</div>
+  </div>
+
+  <div class="c violet clair">
+    <h2><span class="n">1</span><span class="bar">Le pitch de 3 minutes (durée exacte donnée au brief)</span></h2>
+    <div class="pitch">
+      <div style="flex:20;background:#ece5f8"><b>0:00 à 0:20</b>La phrase d'identité, et la personne appelée ce matin</div>
+      <div style="flex:20"><b>0:20 à 0:40</b>L'avant : le vrai document, la vraie perte</div>
+      <div style="flex:62;background:#e1f3e4"><b>0:40 à 2:10 · la démo</b>Un seul parcours, données préchargées, un « après » net. Quelque chose marche à l'écran avant 90 secondes.</div>
+      <div style="flex:25"><b>2:10 à 2:35</b>Ce qui marche, ce qui est simulé, ce qui casse en premier</div>
+      <div style="flex:25;background:#fdf1c9"><b>2:35 à 3:00</b>Qui paie, la suite, la phrase redite</div>
+    </div>
+    <div class="formule" style="font-size:16px">[Nom] permet à [personne] de [résultat] en [temps], au lieu de [douleur chiffrée]</div>
+    <p style="margin:0"><b>Ouverture du gagnant CrossBeam</b> : <span class="cite" style="font-size:15px">Everyone thinks California has a housing crisis. We don't. We have a permit crisis</span>. Une phrase, et le jury sait de quoi on parle. Pour 5 minutes : rallonge la démo, pas le contexte.</p>
+  </div>
+
+  <div class="grille" style="grid-template-columns:1fr 1fr;margin-top:10px;align-items:stretch">
+    <div class="c vert clair aere">
+      <h2><span class="n">2</span><span class="bar">La démo qui ne peut pas planter</span></h2>
+      <ul class="ok">
+        <li><b>Vidéo de secours</b> de 60 secondes, faite samedi soir, refaite dimanche (le règlement l'accepte au dépôt)</li>
+        <li>Formulaires <b>déjà remplis</b>, données préchargées, appel lent simulé</li>
+        <li>Un compte de démo, un navigateur, les onglets ouverts, partage de connexion prêt</li>
+        <li>Testée sur un autre ordinateur que celui qui a codé</li>
+      </ul>
+      <p style="margin-top:4px"><b>Réponses d'IA enregistrées</b> : en secours seulement. Si un juré tape autre chose, l'appli doit répondre. Et on dit ce qui est simulé : le cacher se voit.</p>
+    </div>
+    <div class="c rose clair aere">
+      <h2><span class="n">3</span><span class="bar">Les 6 questions du jury</span></h2>
+      <ol class="etapes" style="--b:var(--rose)">
+        <li>C'est pour qui, précisément ?</li>
+        <li>Qu'avez-vous construit ce week-end ?</li>
+        <li>Qu'est-ce qui casse en premier avec 1 000 utilisateurs ?</li>
+        <li>Pourquoi un prompt dans ChatGPT ne suffit pas ?</li>
+        <li>Qui paie, et combien ?</li>
+        <li>Qu'est-ce qui est simulé dans ce qu'on vient de voir ?</li>
+      </ol>
+      <p class="def" style="margin:0">Un juré de 2026 : nommer soi-même sa faiblesse fait monter la note ; dire que rien ne casse la fait baisser.</p>
+    </div>
+  </div>
+
+  <div class="grille" style="grid-template-columns:1.2fr 1fr;margin-top:10px;align-items:stretch">
+    <div class="c bleu clair">
+      <h2><span class="n">4</span><span class="bar">Outils : ce qui est vérifié</span></h2>
+      <table>
+        <tr><td><b>Claude Code</b></td><td><code>claude --worktree nom</code> : une session isolée par branche. Mode plan avant d'écrire. Un <b>CLAUDE.md</b> et des skills dans le dépôt : les 4 sessions suivent les mêmes règles.</td></tr>
+        <tr><td><b>Lovable</b></td><td>La liaison GitHub <b>crée un nouveau dépôt</b>, elle ne se branche pas sur un dépôt existant. S'il sert, le projet naît dans Lovable, puis on clone.</td></tr>
+        <tr><td><b>Supabase</b></td><td>Gratuit : <b>2 projets actifs</b>, pause après 1 semaine sans activité. Libère une place avant samedi.</td></tr>
+        <tr><td><b>Gagnants</b></td><td>Plan écrit avant le code (Tekton : 50 tickets en 12 h). 3 à 6 sessions en parallèle, chacune son dossier, une liste « ne pas modifier ».</td></tr>
+      </table>
+      <p class="cite" style="margin:5px 0 0;font-size:15px">Without any guardrails, AI is just a debt generator</p>
+      <p class="small def" style="margin:0">Gagnant de Mistral Paris : sans garde-fous, l'IA fabrique du code à refaire.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <div class="c orange clair aere" style="flex:1">
+        <h2><span class="n">5</span><span class="bar">La part de chance</span></h2>
+        <p style="margin:0">Le thème et ses places restantes, le <b>tirage au sort</b> du duel et de l'adversaire, l'ordre de passage, la composition du jury, le vote du public. Tu contrôles le reste : le problème, le parcours, le pitch, ton sommeil.</p>
+      </div>
+      <div class="c jaune clair aere" style="flex:1">
+        <h2><span class="n">6</span><span class="bar">Après dimanche</span></h2>
+        <p>Une étude de 2020 : les projets qui durent viennent d'équipes aux <b>compétences variées</b>, pas de celles qui gagnent.</p>
+        <p style="margin:0"><b>Un futur associé se repère la nuit</b> : il coupe une fonction sans drame, annonce tôt une mauvaise nouvelle, finit à 4h, reste correct à la 20e heure.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="c blanc src" style="margin-top:10px;--b:var(--doux)">
+    <h2 style="font-size:17px;margin-bottom:3px"><span class="bar" style="background:#eee9dc">Sources principales (détail dans recherche.md)</span></h2>
+    <div class="cols small">
+      <span>Règlement et FAQ VCA II, 25/11/2026 : <a href="https://vca.euratechnologies.com/reglement">vca.euratechnologies.com/reglement</a></span>
+      <span>Palmarès de juin : <a href="https://vca.euratechnologies.com/vca1/palmares">vca.euratechnologies.com/vca1/palmares</a></span>
+      <span>Anthropic 2026 : <a href="https://claude.com/blog/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon">claude.com/blog (Opus 4.6)</a>, <a href="https://www.claude.com/blog/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon">(4.7)</a>, <a href="https://claude.com/blog/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon">(Build Day)</a></span>
+      <span>E. Soubiran, Mistral Paris, 02/03/2026 : <a href="https://soubiran.dev/posts/from-idea-to-victory-the-2026-mistral-ai-paris-hackathon">soubiran.dev</a></span>
+      <span>M. Kurbaitaev, juré, 07/2026 : <a href="https://dev.to/kurbaitaev/what-judges-actually-score-notes-from-a-year-of-hackathon-judging-3p4l">dev.to/kurbaitaev</a></span>
+      <span>JetBrains, 5 jurés, 06/2026 : <a href="https://blog.jetbrains.com/ai/2026/06/how-to-win-a-hackathon-notes-from-the-judging-table/">blog.jetbrains.com</a></span>
+      <span>J. Kim, 06/04/2026 : <a href="https://getpushtoprod.substack.com/p/how-to-win-hackathons">getpushtoprod.substack.com</a></span>
+      <span>OpenAI Build Week 2026 : <a href="https://developers.openai.com/blog/build-week-winners">developers.openai.com</a></span>
+      <span>Gama et al., vibe coding, 2025 : <a href="https://arxiv.org/abs/2512.02750">arxiv.org/abs/2512.02750</a></span>
+      <span>Sommeil : <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1739867/">Williamson et Feyer 2000</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/20438143/">Lim et Dinges 2010</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/10329298/">Harrison et Horne 1999</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/16796222/">Brooks et Lack 2006</a></span>
+      <span>Nolte et al., projets après hackathon, 2020 : <a href="https://doi.org/10.1145/3415216">doi.org/10.1145/3415216</a></span>
+      <span>Docs : <a href="https://code.claude.com/docs/en/common-workflows">code.claude.com</a>, <a href="https://docs.lovable.dev/integrations/github">docs.lovable.dev</a>, <a href="https://supabase.com/pricing">supabase.com/pricing</a></span>
+    </div>
+  </div>
+
+  <div class="pied"><span>Fiche du 03/12/2026 · recherche complète : 01-CORE/05-RESSOURCES/07-FICHES/06-hackathon-ia/recherche.md</span><span>Gagner la VCA II · 5 / 5</span></div>
+</section>
+
+</body>
+</html>
